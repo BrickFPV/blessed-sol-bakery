@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blessed Sol Bakery — Petite Cakes, Pudding Shooters & Custom Bakes</title>
+  <meta name="description" content="Soulfully crafted baked goods for every occasion: custom orders, specialty pudding shooters, and petite cakes. Instagram @blessedsolbakery.">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-header-wrap">
+    <header class="site-header container">
+      <nav class="menu top-nav" data-ts-menu="Menu" aria-label="Main navigation">
+        <a href="#top" rel="home" class="brand" aria-current="page">Blessed Sol Bakery</a>
+        <a href="#offerings">Menu</a>
+        <a href="#contact" data-ts-keep class="nav-cta">Order Inquiry</a>
+      </nav>
+    </header>
+  </div>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-location">Small-Batch Bakery · Soulfully Crafted Baked Goods</p>
+        <h1 class="ts-title hero-title">Soulfully crafted bakes for every occasion.</h1>
+        <p class="hero-lead">Custom orders, signature pudding shooters, specialty pudding shooters, and petite cakes crafted from scratch for celebrations and sweet cravings.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">Start an Order Inquiry</a>
+          <a class="btn-ghost" href="https://www.instagram.com/blessedsolbakery/" target="_blank" rel="noopener noreferrer">Instagram @blessedsolbakery</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Pudding Shooters</dt><dd>Classic & specialty flavors</dd></div><div><dt>Petite Cakes</dt><dd>Handcrafted for celebrations</dd></div><div><dt>Custom Orders</dt><dd>Made fresh per occasion</dd></div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <div class="hero-main-photo">
+          <img src="assets/cake-after.jpg" width="1248" height="832" alt="Handcrafted dessert slice plated in warm morning light" fetchpriority="high">
+        </div>
+        <div class="hero-sub-strip">
+          <img src="assets/cake-before.jpg" width="1248" height="832" alt="Whole artisan petite cake on a matte ceramic stand">
+          <img src="assets/counter-spread.jpg" width="1248" height="832" alt="Freshly baked small-batch treats arranged on linen">
+        </div>
+      </div>
+    </div>
+  </section>
+  <main id="main">
+    <section class="section section-light" id="offerings" aria-labelledby="offerings-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="ts-title section-title" id="offerings-title">Signature treats</h2>
+          <p class="section-sub">Select what you’re looking for below to open a pre-filled custom order email.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3 class="card-title">Petite Cakes</h3>
+            <p class="card-desc">Handcrafted small-scale celebration cakes rich in flavor and cleanly finished.</p>
+            <ul class="check-list"><li>Perfect for intimate birthdays & dinners</li><li>Made fresh to order</li><li>Custom flavor & finish inquiries welcome</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Petite Cake">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Pudding Shooters</h3>
+            <p class="card-desc">Crowd-favorite layered pudding shooters portioned cleanly for parties and events.</p>
+            <ul class="check-list"><li>Easy grab-and-enjoy event sizing</li><li>Rich, creamy homemade layers</li><li>Ideal for showers, brunches & birthdays</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Pudding Shooters">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Specialty Pudding Shooters</h3>
+            <p class="card-desc">Elevated seasonal and signature flavor twists crafted for standout dessert tables.</p>
+            <ul class="check-list"><li>Custom flavor assortments per dozen</li><li>Clean presentation ready to serve</li><li>Advance booking for weekend events</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Specialty Pudding Shooters">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Custom Occasion Orders</h3>
+            <p class="card-desc">Tailored dessert spreads mixing petite cakes and shooters for your guest count.</p>
+            <ul class="check-list"><li>Planned around your date & theme</li><li>Soulfully baked in small batches</li><li>Direct email planning with the bakery</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Custom Event Order">Select for quote</button>
+          </article></div>
+      </div>
+    </section>
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container booking-layout">
+        <div>
+          <h2 class="ts-title section-title" id="contact-title">Inquire for a custom order</h2>
+          <p class="section-sub">Pick your treat type and share your event date—your email opens ready to send.</p>
+          <div class="builder-group">
+            <span class="builder-label">1. Choose option</span>
+            <div class="pill-row" role="group" aria-label="Choose option"><button type="button" class="opt-btn" data-choice="Petite Cake" aria-pressed="true">Petite Cake</button><button type="button" class="opt-btn" data-choice="Pudding Shooters" aria-pressed="false">Pudding Shooters</button><button type="button" class="opt-btn" data-choice="Specialty Pudding Shooters" aria-pressed="false">Specialty Pudding Shooters</button><button type="button" class="opt-btn" data-choice="Custom Event Order" aria-pressed="false">Custom Event Order</button></div>
+          </div>
+          <div class="builder-group">
+            <label class="builder-label" for="note-input">2. Event date, quantity & flavors (optional)</label>
+            <input id="note-input" class="text-input" type="text" placeholder="e.g. Next Saturday, 2 dozen specialty pudding shooters + 1 petite cake" autocomplete="off">
+          </div>
+        </div>
+        <aside class="summary-card" aria-label="Ready message">
+          <h3 class="summary-heading">Ready to send</h3>
+          <p class="summary-preview" id="msg-preview"></p>
+          <div class="summary-actions">
+            
+            <a id="email-link" class="btn-primary btn-full" href="mailto:blessedsolbakery@gmail.com">Email blessedsolbakery@gmail.com</a>
+          </div>
+          <p class="summary-note">Instagram: <a href="https://www.instagram.com/blessedsolbakery/" target="_blank" rel="noopener noreferrer">@blessedsolbakery</a> · Email: <a href="mailto:blessedsolbakery@gmail.com">blessedsolbakery@gmail.com</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Blessed Sol Bakery</strong> · Soulfully Crafted Baked Goods</p>
+      <p><a href="mailto:blessedsolbakery@gmail.com">blessedsolbakery@gmail.com</a> · <a href="https://www.instagram.com/blessedsolbakery/" target="_blank" rel="noopener noreferrer">@blessedsolbakery</a></p>
+    </div>
+  </footer>
+</body>
+</html>
